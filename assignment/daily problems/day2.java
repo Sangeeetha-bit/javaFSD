@@ -1,0 +1,10 @@
+https://www.codechef.com/practice/course/java/LPJAAS02/problems/LJAAS11
+https://www.codechef.com/practice/course/java/LPJAAS02/problems/LJAAS12
+https://www.codechef.com/practice/course/java/LPJAAS02/problems/LJAAS13
+https://www.codechef.com/practice/course/java/LPJAAS02/problems/LJAAS14
+https://www.codechef.com/practice/course/java/LPJAAS02/problems/LJAAS15
+https://www.codechef.com/practice/course/java/LPJAAS02/problems/LJAAS16
+https://www.codechef.com/practice/course/java/LPJAAS02/problems/LJAAS17
+https://www.codechef.com/practice/course/java/LPJAAS02/problems/LJAAS18
+https://www.codechef.com/practice/course/java/LPJAAS02/problems/LJAAS19
+https://www.codechef.com/practice/course/java/LPJAAS02/problems/LJAAS20
